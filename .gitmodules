@@ -1,0 +1,3 @@
+[submodule "dodo"]
+	path = dodo
+	url = https://github.com/mrtnstkl/dodo.git
